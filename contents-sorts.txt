@@ -1,0 +1,12 @@
+drwx------ 4 g11-am-vathanak g11-am-vathanak 4096 Feb  2 12:00 snap
+drwxrwxr-x 2 g11-am-vathanak g11-am-vathanak 4096 Feb  2 09:16 lab_2
+drwxrwxr-x 2 g11-am-vathanak g11-am-vathanak 4096 Feb  2 09:25 CopyingFolder
+drwxrwxr-x 2 g11-am-vathanak g11-am-vathanak 4096 Feb  2 09:40 MoveFolder
+drwxrwxr-x 2 g11-am-vathanak g11-am-vathanak 4096 Feb  2 10:55 wildcard_lab
+drwxrwxr-x 2 g11-am-vathanak g11-am-vathanak 4096 Feb  3 08:35 document
+drwxrwxr-x 2 g11-am-vathanak g11-am-vathanak 4096 Feb  3 08:57 class_activity2
+drwxrwxr-x 2 g11-am-vathanak g11-am-vathanak 4096 Feb  9 08:52 lab3
+drwxrwxr-x 4 g11-am-vathanak g11-am-vathanak 4096 Feb  2 09:39 desktop
+drwxrwxr-x 5 g11-am-vathanak g11-am-vathanak 4096 Feb  3 12:28 class_activity3
+-rw-rw-r-- 1 g11-am-vathanak g11-am-vathanak    0 Feb  9 08:52 contents.txt
+total 40

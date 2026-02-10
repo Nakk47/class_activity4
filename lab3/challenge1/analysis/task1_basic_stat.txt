@@ -1,0 +1,5 @@
+Number of log files: ls /home/g11-am-vathanak/lab3/challenge1/original_log
+0
+Total lines in logs: wc -l /home/g11-am-vathanak/lab3/challenge1/original_log/*.log
+First 5 entries: head -n 5 /home/g11-am-vathanak/lab3/challenge1/original_log/access.log
+Last 5 entries: tail -n 5 /home/g11-am-vathanak/lab3/challenge1/original_log/access.log
